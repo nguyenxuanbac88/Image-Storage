@@ -1,0 +1,33 @@
+# Flask Image Upload & Compression API - Requirements
+# Production-ready dependencies for mobile app backend
+
+# Core Flask framework
+Flask==3.0.0
+Werkzeug==3.0.1
+
+# CORS support for mobile app
+Flask-CORS==4.0.0
+
+# Image processing
+Pillow==10.2.0
+
+# Cloud storage adapters (uncomment when needed)
+# boto3==1.34.13              # For AWS S3
+# firebase-admin==6.4.0       # For Firebase Storage
+# google-cloud-storage==2.14.0  # For Google Cloud Storage
+
+# Security & validation
+python-dotenv==1.0.0
+
+# Production server (recommended)
+gunicorn==21.2.0            # For Linux/Mac
+# waitress==2.1.2           # For Windows
+
+# Optional: API documentation
+# flask-swagger-ui==4.11.1
+
+# Optional: Rate limiting
+# flask-limiter==3.5.0
+
+# Optional: Monitoring & logging
+# sentry-sdk[flask]==1.40.0
