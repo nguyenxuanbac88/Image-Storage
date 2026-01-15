@@ -568,14 +568,3 @@ pip install Pillow
 - Sử dụng CDN hoặc cloud storage
 - Enable compression trong nginx
 
-## 📄 License
-
-MIT License - Feel free to use in your projects
-
-## 🤝 Support
-
-Nếu gặp vấn đề, hãy tạo issue hoặc liên hệ support.
-
----
-
-**Made with ❤️ for Mobile Developers**
