@@ -1,10 +1,10 @@
 # Image Storage API for AI Training
 
-Pipeline lưu trữ ảnh lossless (không mất dữ liệu) chất lượng cao cho huấn luyện AI, được xây dựng với Flask + Pillow.
+Pipeline lưu trữ ảnh lossless (không mất dữ liệu), được xây dựng với Flask + Pillow.
 
 ## 🎯 Mục đích sử dụng
 
-**⚠️ Hệ thống này được thiết kế để lưu trữ ảnh phục vụ huấn luyện AI, KHÔNG phải để tối ưu hiển thị cho người dùng cuối.**
+
 
 ### Ưu tiên chính:
 - ✅ **Tính toàn vẹn dữ liệu 100%** - Không mất thông tin
